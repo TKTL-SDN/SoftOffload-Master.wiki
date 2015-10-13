@@ -9,4 +9,4 @@ Hello, World!
 
 ## How to extend SoftOffload-Master
 
-[Adding a rest API](https://floodlight.atlassian.net/wiki/pages/viewpage.action?pageId=1343520)
+[REST API](https://github.com/TKTL-SDN/SoftOffload-Master/wiki/REST-API)
