@@ -9,4 +9,4 @@ Hello, World!
 
 ## How to extend SoftOffload-Master
 
-[REST API](https://github.com/TKTL-SDN/SoftOffload-Master/wiki/REST-API)
+[All about REST APIs](https://github.com/TKTL-SDN/SoftOffload-Master/wiki/REST-API)
