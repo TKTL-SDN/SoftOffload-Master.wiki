@@ -19,7 +19,8 @@ Then we need to do a couple things to register this service into our module! Go 
 ```java
 public class Master implements IFloodlightModule, IFloodlightService,
                                IOFSwitchListener, IOFMessageListener,
-                               IStorageSourceListener, ISoftOffloadService {
+                               IStorageSourceListener, 
+                               ISoftOffloadService {
 ```
 
 We also need to really implement this interface in the master module:
@@ -91,10 +92,6 @@ import org.restlet.routing.Router;
 import net.floodlightcontroller.restserver.RestletRoutable;
 
 public class SoftOffloadWebRoutable implements RestletRoutable {
-
-    /* (non-Javadoc)
-     * @see net.floodlightcontroller.restserver.RestletRoutable#getRestlet(org.restlet.Context)
-     */
     @Override
     public Restlet getRestlet(Context context) {
         Router router = new Router(context);
@@ -102,9 +99,6 @@ public class SoftOffloadWebRoutable implements RestletRoutable {
         return router;
     }
 
-    /* (non-Javadoc)
-     * @see net.floodlightcontroller.restserver.RestletRoutable#basePath()
-     */
     @Override
     public String basePath() {
         return "/wm/softoffload";
